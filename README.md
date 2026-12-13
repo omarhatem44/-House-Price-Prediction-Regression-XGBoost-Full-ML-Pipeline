@@ -148,10 +148,10 @@ The pipeline ensures reproducible, clean, and scalable machine learning workflow
 
 ---
 
-## Author
+## 👤 Author
 
-Omar Hatem Ellaban | 
-Machine Learning & Deep Learning Engineer  
+**Omar Hatem Mohamed** · Machine Learning Engineer  
+[GitHub](https://github.com/omarhatem44) · [LinkedIn](https://www.linkedin.com/in/omar-hatem-mohamed) · oellaban03@gmail.com
 
 Feel free to fork, improve, or contact for collaborations!
 
